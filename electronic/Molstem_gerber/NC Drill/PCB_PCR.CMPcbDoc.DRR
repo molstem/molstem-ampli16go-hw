@@ -1,0 +1,29 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB_PCR.CMPcbDoc.PCBDoc   11/11/2026  3:05:42 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer (signal) to Bottom Layer (signal)
+ASCII Plated RoundHoles File : PCB_PCR.CMPcbDoc-RoundHoles-Plated.TXT
+ASCII Non-Plated RoundHoles File : PCB_PCR.CMPcbDoc-RoundHoles-NonPlated.TXT
+ASCII Plated SlotHoles File : PCB_PCR.CMPcbDoc-SlotHoles-Plated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             486       PTH        68.31inch (1735.13mm)
+T2      24mil (0.6mm)                                             Slot              4         PTH        1.45inch (36.92mm)
+T3      26mil (0.65mm)                                            Round             2         PTH        0.23inch (5.78mm)
+T4      26mil (0.66mm)                                            Round             10        PTH        0.45inch (11.43mm)
+T5      30mil (0.762mm)                                           Round             2         PTH        0.20inch (5.08mm)
+T6      39mil (0.99mm)                                            Round             2         PTH        0.18inch (4.50mm)
+T7      39mil (1mm)                                               Round             10        PTH        4.65inch (118.01mm)
+T8      51mil (1.3mm)                                             Round             8         PTH        5.71inch (145.10mm)
+T9      102mil (2.6mm)                                            Round             2         PTH        2.09inch (53.00mm)
+T10     122mil (3.1mm)                                            Round             4         PTH        11.10inch (282.00mm)
+T11     39mil (0.991mm)                                           Round             3         NPTH       0.38inch (9.72mm)
+T12     67mil (1.7mm)                                             Round             1         NPTH       0.00inch (0.00mm)
+T13     75mil (1.9mm)                                             Round             1         NPTH       0.00inch (0.00mm)
+T14     94mil (2.38mm)                                            Round             4         NPTH       0.65inch (16.51mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              539
+
+Total Processing Time (hh:mm:ss) : 00:00:01

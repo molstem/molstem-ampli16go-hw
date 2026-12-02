@@ -1,0 +1,42 @@
+fan
+https://www.kiwi-electronics.com/nl/40mm-12v-ventilator-3329?search=fan%2012v
+
+aluminum base
+https://nl.aliexpress.com/item/1005008611280370.html?spm=a2g0o.order_list.order_list_main.53.181d1802bsqxkM&gatewayAdapt=glo2nld
+
+spacer
+https://www.digikey.nl/en/products/detail/w%C3%BCrth-elektronik/971250154/9488662
+
+https://www.digikey.nl/en/products/detail/w%C3%BCrth-elektronik/971150154/9488639
+
+https://www.digikey.nl/en/products/detail/w%C3%BCrth-elektronik/971050154/9488600?s=N4IgTCBcDaIJwHYCMAGArCpaAsIC6AvkA
+
+switch
+https://www.digikey.nl/en/products/detail/aratas-formerly-omron-components/SS-5GL/272367
+
+rotary
+https://www.digikey.nl/en/products/detail/bourns-inc/PEC11R-4215F-S0024/4499665
+
+LCD cable
+https://www.digikey.nl/en/products/detail/gct/05-20-A-0101-A-4-06-4-T/21266311
+
+buzzer
+https://www.digikey.nl/en/products/detail/same-sky-formerly-cui-devices/CMI-9653S-SMT-TR/6012408
+
+3 leds 0402 package
+Red
+Green
+Blue
+
+LCD 4x20
+https://www.otronic.nl/nl/2004-lcd-5v-blauw-backlight-20x4
+
+temp sensor x2
+https://www.digikey.nl/en/products/detail/te-connectivity-measurement-specialties/GA10K3MCD1/5277239
+
+Threads
+https://nl.aliexpress.com/item/1005005920120561.html?spm=a2g0o.order_list.order_list_main.41.181d1802bsqxkM&gatewayAdapt=glo2nld
+
+Screws
+M2.5mm
+

@@ -1,0 +1,18 @@
+Project Outputs Generation Report
+---------------------------------
+Start Output Generation At 3:05:42 PM On 11/11/2026
+
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [PCB_PCR.CMPcbDoc.PCBDoc]
+   Generated File[PCB_PCR.CMPcbDoc-RoundHoles-Plated.TXT]
+   Generated File[PCB_PCR.CMPcbDoc-RoundHoles-NonPlated.TXT]
+   Generated File[PCB_PCR.CMPcbDoc-SlotHoles-Plated.TXT]
+   Generated File[PCB_PCR.CMPcbDoc.LDP]
+   Generated File[PCB_PCR.CMPcbDoc.DRR]
+
+
+Files Generated   : 5
+Documents Printed : 0
+
+Finished Output Generation At 3:05:43 PM On 11/11/2026

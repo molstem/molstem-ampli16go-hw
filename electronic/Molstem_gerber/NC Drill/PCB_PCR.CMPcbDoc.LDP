@@ -1,0 +1,4 @@
+Layer Pairs Export File for PCB: c:\net\data\arkservice\d430a255-2ed9-401e-a191-86042fc10b1c\s\e\PCB_PCR.CMPcbDoc.PCBDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=pcb_pcr.cmpcbdoc-roundholes-plated.txt|DrillLayers=gtl,g1,g2,g3,g4,gbl
+LayersSetName=Top_Bot_Plated_Slot_Holes|DrillFile=pcb_pcr.cmpcbdoc-slotholes-plated.txt|DrillLayers=gtl,g1,g2,g3,g4,gbl
+LayersSetName=Top_Bot_NonPlated_Thru_Holes|DrillFile=pcb_pcr.cmpcbdoc-roundholes-nonplated.txt|DrillLayers=gtl,g1,g2,g3,g4,gbl
